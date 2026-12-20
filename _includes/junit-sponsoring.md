@@ -175,9 +175,6 @@ Your donations will help to make that a reality!
       Zerocode
     </div>
     <div class="col">
-      Zoran Regvart
-    </div>
-    <div class="col">
       Atsushi Komiya
     </div>
     <div class="col">
