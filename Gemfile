@@ -6,3 +6,6 @@ gem "jekyll-sass-converter", "~> 3.0"
 
 # Required for `jekyll serve` on Ruby 3 (no longer a default gem).
 gem "webrick", "~> 1.8"
+
+# Required by liquid 4 on Ruby 3.4+ (no longer a default gem, and liquid does not declare it).
+gem "bigdecimal"
